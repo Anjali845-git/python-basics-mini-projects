@@ -1,16 +1,19 @@
-# python-basics-mini-projects
+# Python basics: mini projects
 
-A collection of small Python automation scripts built while learning the language.  
-Covers **basic operations, randomization, and file handling** — simple but practical programs for everyday tasks.
+Three small command-line programs I wrote while learning Python. They use only the standard library.
 
-## 📂 Included Scripts
-1. **calculator.py** — Performs basic arithmetic operations (+, −, ×, ÷).  
-2. **password_generator.py** — Generates secure random passwords using Python’s `random` and `string` libraries.  
-3. **todo_list.py** — A simple command-line To-Do List app that lets you add, view, and remove daily tasks.
+| Script | What it does | Practises |
+|---|---|---|
+| `calculator.py` | Adds, subtracts, multiplies and divides two numbers | Functions, conditionals |
+| `password_generator.py` | Creates a random password of any length | `secrets` and `string` modules |
+| `todo_list.py` | Adds, lists and removes tasks from a menu | Lists, loops, error handling |
 
----
+## Run it
 
-## 🚀 How to Run
 ```bash
-python filename.py
----          
+git clone https://github.com/Anjali845-git/python-basics-mini-projects.git
+cd python-basics-mini-projects
+python calculator.py
+```
+
+Tasks in the to-do list are kept in memory, so they are lost when you exit.
